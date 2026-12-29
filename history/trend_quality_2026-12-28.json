@@ -1,0 +1,783 @@
+{
+  "schema_version": "2.0",
+  "published_at": "2026-12-29T01:09:09+00:00",
+  "model": {
+    "id": "locked_defensive_staggered_v25",
+    "display_name": "Trend Quality Rankings",
+    "observation_date": "2026-12-28",
+    "research_horizon": "approximately 21 trading sessions",
+    "universe_analyzed": 160
+  },
+  "rankings": [
+    {
+      "rank": 1,
+      "symbol": "MPC",
+      "score": 100,
+      "previous_rank": 1,
+      "rank_change": 0,
+      "days_in_top_20": 51,
+      "setup": "Trend continuation",
+      "trend_state": "Strong",
+      "price_position": "Near 20-day MA",
+      "risk_label": "Moderate",
+      "summary": "MPC shows an established long-term trend. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 98,
+        "momentum": 21,
+        "trend_efficiency": 14,
+        "acceleration": 37,
+        "price_position": 94,
+        "volatility_quality": 10
+      },
+      "reference_levels": {
+        "latest_close": 365.38,
+        "ma_20": 362.04,
+        "ma_50": 404.2,
+        "ma_200": 318.26,
+        "range_low_20": 329.01,
+        "range_high_20": 388.13,
+        "atr": 11.25,
+        "atr_percent": 3.08
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 2,
+      "symbol": "AMD",
+      "score": 99,
+      "previous_rank": 3,
+      "rank_change": 1,
+      "days_in_top_20": 4,
+      "setup": "Trend continuation",
+      "trend_state": "Strong",
+      "price_position": "Above 200-day MA",
+      "risk_label": "High",
+      "summary": "AMD shows an established long-term trend. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 93,
+        "momentum": 97,
+        "trend_efficiency": 3,
+        "acceleration": 23,
+        "price_position": 96,
+        "volatility_quality": 3
+      },
+      "reference_levels": {
+        "latest_close": 484.13,
+        "ma_20": 456.64,
+        "ma_50": 501.28,
+        "ma_200": 449.41,
+        "range_low_20": 402.69,
+        "range_high_20": 515.64,
+        "atr": 28.72,
+        "atr_percent": 5.93
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 3,
+      "symbol": "VLO",
+      "score": 99,
+      "previous_rank": 2,
+      "rank_change": -1,
+      "days_in_top_20": 48,
+      "setup": "Trend continuation",
+      "trend_state": "Strong",
+      "price_position": "Above 200-day MA",
+      "risk_label": "Moderate",
+      "summary": "VLO shows an established long-term trend, improving short-term behaviour, relatively efficient price movement. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 99,
+        "momentum": 17,
+        "trend_efficiency": 79,
+        "acceleration": 82,
+        "price_position": 98,
+        "volatility_quality": 41
+      },
+      "reference_levels": {
+        "latest_close": 366.07,
+        "ma_20": 350.0,
+        "ma_50": 378.87,
+        "ma_200": 309.56,
+        "range_low_20": 322.63,
+        "range_high_20": 374.95,
+        "atr": 10.97,
+        "atr_percent": 3.0
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 4,
+      "symbol": "PSX",
+      "score": 98,
+      "previous_rank": 4,
+      "rank_change": 0,
+      "days_in_top_20": 62,
+      "setup": "Approaching breakout",
+      "trend_state": "Strong",
+      "price_position": "Near recent high",
+      "risk_label": "Low",
+      "summary": "PSX shows an established long-term trend, improving short-term behaviour. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 98,
+        "momentum": 19,
+        "trend_efficiency": 56,
+        "acceleration": 68,
+        "price_position": 99,
+        "volatility_quality": 30
+      },
+      "reference_levels": {
+        "latest_close": 253.96,
+        "ma_20": 246.05,
+        "ma_50": 261.65,
+        "ma_200": 213.39,
+        "range_low_20": 226.9,
+        "range_high_20": 256.84,
+        "atr": 6.63,
+        "atr_percent": 2.61
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 5,
+      "symbol": "ANET",
+      "score": 98,
+      "previous_rank": 7,
+      "rank_change": 2,
+      "days_in_top_20": 4,
+      "setup": "Approaching breakout",
+      "trend_state": "Strong",
+      "price_position": "Near recent high",
+      "risk_label": "Elevated",
+      "summary": "ANET shows an established long-term trend, improving short-term behaviour, relatively efficient price movement. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 100,
+        "momentum": 69,
+        "trend_efficiency": 89,
+        "acceleration": 100,
+        "price_position": 100,
+        "volatility_quality": 31
+      },
+      "reference_levels": {
+        "latest_close": 234.69,
+        "ma_20": 205.23,
+        "ma_50": 193.77,
+        "ma_200": 174.59,
+        "range_low_20": 165.41,
+        "range_high_20": 236.23,
+        "atr": 9.61,
+        "atr_percent": 4.1
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 6,
+      "symbol": "CRM",
+      "score": 97,
+      "previous_rank": 5,
+      "rank_change": -1,
+      "days_in_top_20": 26,
+      "setup": "Volatility expansion",
+      "trend_state": "Weak",
+      "price_position": "Below 200-day MA",
+      "risk_label": "Moderate",
+      "summary": "CRM shows relatively efficient price movement.",
+      "components": {
+        "trend": 10,
+        "momentum": 14,
+        "trend_efficiency": 92,
+        "acceleration": 1,
+        "price_position": 1,
+        "volatility_quality": 4
+      },
+      "reference_levels": {
+        "latest_close": 156.03,
+        "ma_20": 168.94,
+        "ma_50": 203.85,
+        "ma_200": 194.66,
+        "range_low_20": 152.72,
+        "range_high_20": 196.57,
+        "atr": 5.27,
+        "atr_percent": 3.38
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 7,
+      "symbol": "TMO",
+      "score": 96,
+      "previous_rank": 15,
+      "rank_change": 8,
+      "days_in_top_20": 40,
+      "setup": "Approaching breakout",
+      "trend_state": "Strong",
+      "price_position": "Near recent high",
+      "risk_label": "Moderate",
+      "summary": "TMO shows an established long-term trend, relatively efficient price movement. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 97,
+        "momentum": 76,
+        "trend_efficiency": 62,
+        "acceleration": 59,
+        "price_position": 97,
+        "volatility_quality": 76
+      },
+      "reference_levels": {
+        "latest_close": 727.25,
+        "ma_20": 699.37,
+        "ma_50": 692.96,
+        "ma_200": 573.54,
+        "range_low_20": 651.91,
+        "range_high_20": 729.68,
+        "atr": 17.85,
+        "atr_percent": 2.45
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 8,
+      "symbol": "ADP",
+      "score": 96,
+      "previous_rank": 6,
+      "rank_change": -2,
+      "days_in_top_20": 44,
+      "setup": "Extended trend",
+      "trend_state": "Strong",
+      "price_position": "Moderately extended",
+      "risk_label": "Low",
+      "summary": "ADP shows an established long-term trend, relatively efficient price movement. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 94,
+        "momentum": 79,
+        "trend_efficiency": 77,
+        "acceleration": 54,
+        "price_position": 96,
+        "volatility_quality": 99
+      },
+      "reference_levels": {
+        "latest_close": 319.25,
+        "ma_20": 312.97,
+        "ma_50": 302.69,
+        "ma_200": 252.06,
+        "range_low_20": 294.51,
+        "range_high_20": 327.22,
+        "atr": 6.39,
+        "atr_percent": 2.0
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 9,
+      "symbol": "MSFT",
+      "score": 95,
+      "previous_rank": 8,
+      "rank_change": -1,
+      "days_in_top_20": 35,
+      "setup": "Near trend support",
+      "trend_state": "Mixed",
+      "price_position": "Near 20-day MA",
+      "risk_label": "Low",
+      "summary": "MSFT shows a developing long-term trend, relatively efficient price movement.",
+      "components": {
+        "trend": 52,
+        "momentum": 27,
+        "trend_efficiency": 65,
+        "acceleration": 22,
+        "price_position": 50,
+        "volatility_quality": 41
+      },
+      "reference_levels": {
+        "latest_close": 463.73,
+        "ma_20": 455.04,
+        "ma_50": 498.67,
+        "ma_200": 446.36,
+        "range_low_20": 418.67,
+        "range_high_20": 503.8,
+        "atr": 13.1,
+        "atr_percent": 2.83
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 10,
+      "symbol": "TGT",
+      "score": 94,
+      "previous_rank": 10,
+      "rank_change": 0,
+      "days_in_top_20": 8,
+      "setup": "Trend continuation",
+      "trend_state": "Strong",
+      "price_position": "Near trend support",
+      "risk_label": "Low",
+      "summary": "TGT shows an established long-term trend. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 94,
+        "momentum": 98,
+        "trend_efficiency": 38,
+        "acceleration": 4,
+        "price_position": 79,
+        "volatility_quality": 35
+      },
+      "reference_levels": {
+        "latest_close": 162.17,
+        "ma_20": 166.69,
+        "ma_50": 160.85,
+        "ma_200": 141.48,
+        "range_low_20": 157.0,
+        "range_high_20": 180.86,
+        "atr": 5.07,
+        "atr_percent": 3.13
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 11,
+      "symbol": "REGN",
+      "score": 94,
+      "previous_rank": 9,
+      "rank_change": -2,
+      "days_in_top_20": 13,
+      "setup": "Trend continuation",
+      "trend_state": "Strong",
+      "price_position": "Near 20-day MA",
+      "risk_label": "Moderate",
+      "summary": "REGN shows an established long-term trend, relatively efficient price movement. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 99,
+        "momentum": 99,
+        "trend_efficiency": 96,
+        "acceleration": 43,
+        "price_position": 94,
+        "volatility_quality": 88
+      },
+      "reference_levels": {
+        "latest_close": 1040.0,
+        "ma_20": 1022.89,
+        "ma_50": 927.26,
+        "ma_200": 773.11,
+        "range_low_20": 916.66,
+        "range_high_20": 1068.0,
+        "atr": 22.97,
+        "atr_percent": 2.21
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 12,
+      "symbol": "ABBV",
+      "score": 93,
+      "previous_rank": 12,
+      "rank_change": 0,
+      "days_in_top_20": 11,
+      "setup": "Approaching breakout",
+      "trend_state": "Strong",
+      "price_position": "Near recent high",
+      "risk_label": "Low",
+      "summary": "ABBV shows an established long-term trend, improving short-term behaviour, relatively efficient price movement. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 91,
+        "momentum": 62,
+        "trend_efficiency": 75,
+        "acceleration": 74,
+        "price_position": 91,
+        "volatility_quality": 98
+      },
+      "reference_levels": {
+        "latest_close": 293.21,
+        "ma_20": 288.09,
+        "ma_50": 287.55,
+        "ma_200": 246.61,
+        "range_low_20": 275.78,
+        "range_high_20": 295.2,
+        "atr": 5.68,
+        "atr_percent": 1.94
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 13,
+      "symbol": "MDT",
+      "score": 92,
+      "previous_rank": 11,
+      "rank_change": -2,
+      "days_in_top_20": 9,
+      "setup": "Trend continuation",
+      "trend_state": "Positive",
+      "price_position": "Near 20-day MA",
+      "risk_label": "Low",
+      "summary": "MDT shows a developing long-term trend, relatively efficient price movement.",
+      "components": {
+        "trend": 55,
+        "momentum": 74,
+        "trend_efficiency": 82,
+        "acceleration": 9,
+        "price_position": 42,
+        "volatility_quality": 34
+      },
+      "reference_levels": {
+        "latest_close": 93.56,
+        "ma_20": 93.61,
+        "ma_50": 95.93,
+        "ma_200": 87.47,
+        "range_low_20": 89.64,
+        "range_high_20": 102.61,
+        "atr": 1.93,
+        "atr_percent": 2.07
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 14,
+      "symbol": "MRK",
+      "score": 92,
+      "previous_rank": 19,
+      "rank_change": 5,
+      "days_in_top_20": 22,
+      "setup": "Trend continuation",
+      "trend_state": "Strong",
+      "price_position": "Near 20-day MA",
+      "risk_label": "Low",
+      "summary": "MRK shows an established long-term trend.",
+      "components": {
+        "trend": 80,
+        "momentum": 38,
+        "trend_efficiency": 57,
+        "acceleration": 26,
+        "price_position": 51,
+        "volatility_quality": 56
+      },
+      "reference_levels": {
+        "latest_close": 138.22,
+        "ma_20": 139.13,
+        "ma_50": 142.76,
+        "ma_200": 130.17,
+        "range_low_20": 133.11,
+        "range_high_20": 147.53,
+        "atr": 2.69,
+        "atr_percent": 1.95
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 15,
+      "symbol": "LLY",
+      "score": 91,
+      "previous_rank": 13,
+      "rank_change": -2,
+      "days_in_top_20": 10,
+      "setup": "Trend continuation",
+      "trend_state": "Strong",
+      "price_position": "Near 20-day MA",
+      "risk_label": "Low",
+      "summary": "LLY shows an established long-term trend. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 88,
+        "momentum": 82,
+        "trend_efficiency": 8,
+        "acceleration": 20,
+        "price_position": 69,
+        "volatility_quality": 21
+      },
+      "reference_levels": {
+        "latest_close": 1346.24,
+        "ma_20": 1364.91,
+        "ma_50": 1340.92,
+        "ma_200": 1145.27,
+        "range_low_20": 1285.35,
+        "range_high_20": 1451.26,
+        "atr": 26.77,
+        "atr_percent": 1.99
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 16,
+      "symbol": "CSCO",
+      "score": 91,
+      "previous_rank": null,
+      "rank_change": null,
+      "days_in_top_20": 1,
+      "setup": "Approaching breakout",
+      "trend_state": "Strong",
+      "price_position": "Near recent high",
+      "risk_label": "Moderate",
+      "summary": "CSCO shows an established long-term trend, improving short-term behaviour, relatively efficient price movement. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 95,
+        "momentum": 95,
+        "trend_efficiency": 100,
+        "acceleration": 98,
+        "price_position": 98,
+        "volatility_quality": 84
+      },
+      "reference_levels": {
+        "latest_close": 132.2,
+        "ma_20": 118.33,
+        "ma_50": 110.08,
+        "ma_200": 105.82,
+        "range_low_20": 89.98,
+        "range_high_20": 133.97,
+        "atr": 4.77,
+        "atr_percent": 3.61
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 17,
+      "symbol": "V",
+      "score": 90,
+      "previous_rank": 18,
+      "rank_change": 1,
+      "days_in_top_20": 4,
+      "setup": "Approaching breakout",
+      "trend_state": "Strong",
+      "price_position": "Near recent high",
+      "risk_label": "Low",
+      "summary": "V shows an established long-term trend, improving short-term behaviour, relatively efficient price movement. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 92,
+        "momentum": 69,
+        "trend_efficiency": 95,
+        "acceleration": 88,
+        "price_position": 95,
+        "volatility_quality": 89
+      },
+      "reference_levels": {
+        "latest_close": 447.08,
+        "ma_20": 430.76,
+        "ma_50": 418.4,
+        "ma_200": 358.34,
+        "range_low_20": 401.19,
+        "range_high_20": 448.63,
+        "atr": 7.03,
+        "atr_percent": 1.57
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 18,
+      "symbol": "JNJ",
+      "score": 89,
+      "previous_rank": 16,
+      "rank_change": -2,
+      "days_in_top_20": 6,
+      "setup": "Trend continuation",
+      "trend_state": "Positive",
+      "price_position": "Near 20-day MA",
+      "risk_label": "Low",
+      "summary": "JNJ shows a developing long-term trend, relatively efficient price movement.",
+      "components": {
+        "trend": 64,
+        "momentum": 37,
+        "trend_efficiency": 63,
+        "acceleration": 26,
+        "price_position": 38,
+        "volatility_quality": 56
+      },
+      "reference_levels": {
+        "latest_close": 259.13,
+        "ma_20": 260.61,
+        "ma_50": 265.24,
+        "ma_200": 250.76,
+        "range_low_20": 249.91,
+        "range_high_20": 273.11,
+        "atr": 4.88,
+        "atr_percent": 1.88
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 19,
+      "symbol": "KO",
+      "score": 89,
+      "previous_rank": 14,
+      "rank_change": -5,
+      "days_in_top_20": 8,
+      "setup": "Trend continuation",
+      "trend_state": "Strong",
+      "price_position": "Near 20-day MA",
+      "risk_label": "Low",
+      "summary": "KO shows an established long-term trend. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 86,
+        "momentum": 71,
+        "trend_efficiency": 37,
+        "acceleration": 41,
+        "price_position": 71,
+        "volatility_quality": 84
+      },
+      "reference_levels": {
+        "latest_close": 94.86,
+        "ma_20": 94.48,
+        "ma_50": 94.36,
+        "ma_200": 84.94,
+        "range_low_20": 91.69,
+        "range_high_20": 97.78,
+        "atr": 1.38,
+        "atr_percent": 1.46
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    },
+    {
+      "rank": 20,
+      "symbol": "MA",
+      "score": 88,
+      "previous_rank": null,
+      "rank_change": null,
+      "days_in_top_20": 1,
+      "setup": "Approaching breakout",
+      "trend_state": "Strong",
+      "price_position": "Near recent high",
+      "risk_label": "Low",
+      "summary": "MA shows an established long-term trend, improving short-term behaviour, relatively efficient price movement. Its score also benefits from avoiding some of the overextension characteristics the model penalises.",
+      "components": {
+        "trend": 89,
+        "momentum": 70,
+        "trend_efficiency": 91,
+        "acceleration": 80,
+        "price_position": 88,
+        "volatility_quality": 91
+      },
+      "reference_levels": {
+        "latest_close": 682.01,
+        "ma_20": 662.85,
+        "ma_50": 643.97,
+        "ma_200": 556.18,
+        "range_low_20": 624.11,
+        "range_high_20": 686.0,
+        "atr": 10.78,
+        "atr_percent": 1.58
+      },
+      "research_prompts": [
+        "Review the next earnings date",
+        "Check recent company and industry news",
+        "Compare valuation with historical levels",
+        "Review recent support and resistance areas",
+        "Consider whether current volatility fits your risk tolerance"
+      ]
+    }
+  ],
+  "departures": [
+    {
+      "symbol": "ELV",
+      "previous_rank": 17
+    },
+    {
+      "symbol": "AAPL",
+      "previous_rank": 20
+    }
+  ]
+}
